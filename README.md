@@ -78,7 +78,7 @@ This version explores controlling LED brightness beyond the standard Arduino PWM
 
 | Parameter | Value |
 | --- | --- |
-| LDR Threshold | 1000 |
+| LDR Threshold | 900 |
 | Vehicle Detection Distance | 35 cm |
 | Medium Brightness | 127 (for Hardware PWM) & 4 (for Software PWM)|
 | Serial Baud Rate | 9600 |
