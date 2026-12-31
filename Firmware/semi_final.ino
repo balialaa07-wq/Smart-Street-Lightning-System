@@ -4,7 +4,7 @@ const int LDR_PIN = A0;
 const int TRIG_PIN = 7;
 const int ECHO_PIN = 8;
 
-// Seven LEDs
+// Six LEDs
 const int leds[] = {3, 5, 6, 9, 10, 11};
 
 const int numberOfLEDs = 6;
@@ -13,7 +13,7 @@ const int numberOfLEDs = 6;
 const int lightThreshold = 900;
 const int carDistance = 35;
 
-// Brightness
+// Medium Brightness
 const int mediumLight = 127;
 
 void setup() 
@@ -91,5 +91,5 @@ void loop() {
     }
   }
 
-  delay(100);
+  delay(250);
 }
