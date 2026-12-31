@@ -15,7 +15,7 @@ const int lightThreshold = 900;
 const int carDistance = 20;
 const int mediumLight = 127;
 
-// LED 7: Software PWM on pin 12
+// LEDs 7 & 8 : Software PWM on pins 12 & 13 
 volatile byte led7Duty = 0;
 volatile byte led8Duty = 0;
 
@@ -24,7 +24,7 @@ ISR(TIMER1_OVF_vect)
   static byte phase = 0;
   phase = (phase + 1) & 7;
  
- //PIN 12 :
+ //PINs 12 & 13 :
   if (phase < led7Duty)
   {
     PORTB |= (1 << PORTB4);
