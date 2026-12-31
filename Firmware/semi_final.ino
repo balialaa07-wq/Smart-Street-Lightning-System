@@ -11,7 +11,7 @@ const int numberOfLEDs = 6;
 
 // Thresholds
 const int lightThreshold = 900;
-const int carDistance = 35;
+const int carDistance = 20;
 
 // Medium Brightness
 const int mediumLight = 127;
